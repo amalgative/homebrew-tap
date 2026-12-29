@@ -1,26 +1,26 @@
 class AmalgativeServer < Formula
   desc "Apache-2.0 self-hosted collaboration server for Amalgative Redline, Draft, and Sequence"
   homepage "https://amalgative.com/software/server/"
-  version "0.2.19"
+  version "0.2.20"
   license "Apache-2.0"
   on_macos do
     on_arm do
-      url "https://github.com/amalgative/Server/releases/download/v0.2.19/amalgative-server-0.2.19-macos-arm64.zip"
-      sha256 "f09c7c606b8254458a5885b705e581642447568965f368527892eae938ab6ffb"
+      url "https://github.com/amalgative/Server/releases/download/v0.2.20/amalgative-server-0.2.20-macos-arm64.zip"
+      sha256 "1b0f88cdbbc88f9a05f3fd843d7bd1300f8b39cca07f33cf8d511952359156b6"
     end
     on_intel do
-      url "https://github.com/amalgative/Server/releases/download/v0.2.19/amalgative-server-0.2.19-macos-x64.zip"
-      sha256 "27508bd4f2a6d960dc56febf25670dab7c393e360aa05641dff67fe5f2050a97"
+      url "https://github.com/amalgative/Server/releases/download/v0.2.20/amalgative-server-0.2.20-macos-x64.zip"
+      sha256 "41b49c900ac76e6d71213302230f366144b13184b5239ea69dd283dde6d9f0c8"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/amalgative/Server/releases/download/v0.2.19/amalgative-server-0.2.19-linux-arm64.zip"
-      sha256 "429d45fa95c44bd0435d4df6fc56d4d0be98a230ccae3c0a995f6623758a6cf2"
+      url "https://github.com/amalgative/Server/releases/download/v0.2.20/amalgative-server-0.2.20-linux-arm64.zip"
+      sha256 "f5dc5f6f53812ee99b445b6b042e310402b1b5a4272e98c25bf1d20613796a37"
     end
     on_intel do
-      url "https://github.com/amalgative/Server/releases/download/v0.2.19/amalgative-server-0.2.19-linux-x64.zip"
-      sha256 "422797d231b129654f02f969b48e006f55ce9d217a5364ffe167b837a20a3983"
+      url "https://github.com/amalgative/Server/releases/download/v0.2.20/amalgative-server-0.2.20-linux-x64.zip"
+      sha256 "9542aafe374c1d6cdd5c716d53e61c74e60e57c8bddc8ca62728b3e5f7fd0d1d"
     end
   end
   def install
